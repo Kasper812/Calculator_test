@@ -7,12 +7,6 @@
 
 Простой, но функциональный калькулятор с современным дизайном, написанный на чистом JavaScript. Поддерживает все основные арифметические операции и управление с клавиатуры.
 
-## 🚀 Демо
-
-[![Открыть демо](https://img.shields.io/badge/🌐-Живое_демо-2c3e50?style=for-the-badge)](https://your-username.github.io/calculator)
-
-![Скриншот калькулятора](https://via.placeholder.com/400x500/2c3e50/ffffff?text=Калькулятор)
-
 ## 📖 О проекте
 
 Это мой первый учебный проект в портфолио, созданный для демонстрации базовых навыков фронтенд-разработки.
@@ -44,5 +38,5 @@
 
 1. **Клонируйте репозиторий:**
 ```bash
-git clone https://github.com/your-username/calculator.git
+git clone https://github.com/Kasper812/Calculator_test
 cd calculator
